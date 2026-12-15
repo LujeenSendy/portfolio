@@ -1,0 +1,37 @@
+# Automated Date Fruit Variety Classification
+
+**Award-winning university group project | 2025–2026**
+
+## Award & Recognition
+Third place in the Scientific Poster Competition at the 6th International Dates Conference & Exhibition (NCPD 2025), as reported by the project team and supported by the award ceremony photograph. This is a poster award, not a claim of publication.
+
+## Project Overview
+Image-based classification of Ajwa, Galaxy, Rutab and Sokari using MobileNetV2. The project investigates preprocessing choices and extends the pipeline with CPU multithreading for agricultural automation.
+
+## Phase 1 — Image Processing (ARTI 404)
+775 images; reported 70/20/10 training/validation/test split. Images resized to 224 × 224. Techniques: Sobel, histogram equalization, Canny, enhanced histogram equalization, and Gaussian denoising with sharpening.
+
+| Technique | Reported test accuracy |
+|---|---:|
+| Original | 94.81% |
+| Sobel | 80.00% |
+| Histogram equalization | 92.50% |
+| Canny | 82.50% |
+| Enhanced HE | 92.50% |
+| Denoising + sharpening | 98.75% |
+
+Historical academic results, not independently reproduced. Original code includes separate random splits and machine-specific paths; identical held-out samples across experiments are not established.
+
+## Phase 2 — Parallel Architecture and Programming (ARTI 503)
+Task-level CPU multithreading using ThreadPoolExecutor. Compared sequential execution, unsynchronized shared updates, critical sections, lock-based atomic-style updates and reduction. The report identifies reduction as a favorable correctness/performance tradeoff. Timings are hardware-dependent and have not been independently reproduced.
+
+## Dataset
+The Stage 3 report cites Wadha S. N. Al-Hamdan, Date Fruit Image Dataset in Controlled Environment (Kaggle), reference 35. Four classes selected. Dataset not redistributed.
+
+## Team & Supervisors
+Phase 1 final report: Lujeen Maher Sendy, Nora Sami Alsunaid, Norah Saleh Alfaleh, Sara Tariq Alshalfan, Sara Hamed Almosayab. Presentation additionally credits Sara Sultan Alzahrani. Instructor: Dr. Noor Felemban.
+
+Phase 2: Lujeen Sendy, Sara Alshalfan, Norah Alfaleh, Sara Almosayab, Nora Alsunaid, Sara Alzahrani, Leena Bukair. Instructor: Dr. Rabab Alkhalifa. The report states equal student contributions.
+
+## Availability
+Source notebooks, trained models and academic reports are intended for private archival. This public page is an overview only.
