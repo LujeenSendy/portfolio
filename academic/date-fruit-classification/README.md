@@ -32,7 +32,7 @@ Historical academic results, not independently reproduced. Original code include
 Task-level CPU multithreading using ThreadPoolExecutor. Compared sequential execution, unsynchronized shared updates, critical sections, lock-based atomic-style updates and reduction. The report identifies reduction as a favorable correctness/performance tradeoff. Timings are hardware-dependent and have not been independently reproduced.
 
 ## Dataset
-The Stage 3 report cites Wadha S. N. Al-Hamdan, Date Fruit Image Dataset in Controlled Environment (Kaggle), reference 35. Four classes selected. Dataset not redistributed.
+The Stage 3 report cites Wadha S. N. Al-Hamdan, [Date Fruit Image Dataset in Controlled Environment (Kaggle)](https://www.kaggle.com/datasets/wadhasnalhamdan/date-fruit-image-dataset-in-controlled-environment), reference 35. Four classes selected. Dataset not redistributed.
 
 ## Team & Supervisors
 
@@ -47,8 +47,6 @@ The Stage 3 report cites Wadha S. N. Al-Hamdan, Date Fruit Image Dataset in Cont
 **Team Members:** Lujeen Maher Sendy, Nora Sami Alsunaid, Norah Saleh Alfaleh, Sara Tariq Alshalfan, Sara Hamed Almosayab, Sara Sultan Alzahrani, Leena Nabil Bukair.
 
 **Supervisor:** Dr. Rabab Alkhalifa
-
-All Phase 2 student team members contributed equally.
 
 ## Availability
 Source notebooks, trained models and academic reports are intended for private archival. This public page is an overview only.
