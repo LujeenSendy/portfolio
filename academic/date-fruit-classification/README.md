@@ -29,9 +29,20 @@ Task-level CPU multithreading using ThreadPoolExecutor. Compared sequential exec
 The Stage 3 report cites Wadha S. N. Al-Hamdan, Date Fruit Image Dataset in Controlled Environment (Kaggle), reference 35. Four classes selected. Dataset not redistributed.
 
 ## Team & Supervisors
-Phase 1 final report: Lujeen Maher Sendy, Nora Sami Alsunaid, Norah Saleh Alfaleh, Sara Tariq Alshalfan, Sara Hamed Almosayab. Presentation additionally credits Sara Sultan Alzahrani. Instructor: Dr. Noor Felemban.
 
-Phase 2: Lujeen Sendy, Sara Alshalfan, Norah Alfaleh, Sara Almosayab, Nora Alsunaid, Sara Alzahrani, Leena Bukair. Instructor: Dr. Rabab Alkhalifa. The report states equal student contributions.
+### Phase 1 — Image Processing
+
+**Team Members:** Lujeen Maher Sendy, Nora Sami Alsunaid, Norah Saleh Alfaleh, Sara Tariq Alshalfan, Sara Hamed Almosayab, Sara Sultan Alzahrani.
+
+**Supervisor:** Dr. Noor Felemban
+
+### Phase 2 — Parallel Architecture and Programming
+
+**Team Members:** Lujeen Maher Sendy, Nora Sami Alsunaid, Norah Saleh Alfaleh, Sara Tariq Alshalfan, Sara Hamed Almosayab, Sara Sultan Alzahrani, Leena Nabil Bukair.
+
+**Supervisor:** Dr. Rabab Alkhalifa
+
+All Phase 2 student team members contributed equally.
 
 ## Availability
 Source notebooks, trained models and academic reports are intended for private archival. This public page is an overview only.
