@@ -2,16 +2,13 @@
 
 A professional portfolio showcasing my Artificial Intelligence projects, technical skills, research, hackathon solutions, and achievements.
 
-## Featured & Award-Winning Projects
+## Projects Overview
 
-- [Automated Date Fruit Variety Classification](academic/date-fruit-classification/README.md) — Third place, NCPD 2025 Scientific Poster Competition | Computer Vision · MobileNetV2 · Parallel Computing | University Group Project
-
-## Academic Projects
-
-| Project | Focus | Project Type | Year |
-| --- | --- | --- | --- |
-| [Fraud Detection in Transactions](academic/fraud-detection/README.md) | Machine Learning · Logistic Regression · XGBoost | University Group Project | 2025 |
+| Project | Domain | Technologies | Type | Year | Achievements & Recognition |
+| --- | --- | --- | --- | --- | --- |
+| [Automated Date Fruit Variety Classification](academic/date-fruit-classification/README.md) | Computer Vision & Parallel Computing | MobileNetV2, Image Processing, Multithreading | Academic Group Project | 2025–2026 | 🥉 Third Place — NCPD 2025 Scientific Poster Competition |
+| [Fraud Detection in Transactions](academic/fraud-detection/README.md) | Machine Learning | Logistic Regression, XGBoost, SMOTE | Academic Group Project | 2025 | ⭐ Full Marks — Academic Project |
 
 ## Availability
 
-This public portfolio showcases project overviews. Source code and academic documentation are maintained privately.
+Project overviews are publicly available. Source code, trained models, and academic documentation are intended for private archival.
