@@ -5,7 +5,9 @@
 ## Award & Recognition
 Third place in the Scientific Poster Competition at the 6th International Dates Conference & Exhibition (NCPD 2025), as reported by the project team and supported by the award ceremony photograph. This is a poster award, not a claim of publication.
 
-![NCPD 2025 award ceremony](ncpd_2025_award_ceremony.webp)
+<p align="center">
+  <img src="ncpd_2025_award_ceremony.webp" alt="NCPD 2025 award ceremony" width="600">
+</p>
 
 *Receiving third place in the Scientific Poster Competition at NCPD 2025.*
 
